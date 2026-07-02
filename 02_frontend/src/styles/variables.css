@@ -1,0 +1,77 @@
+:root {
+
+  /* ==========================
+        BRAND COLORS
+  ========================== */
+
+  --primary: #991B1B;          /* Dark Red */
+  --primary-dark: #7F1D1D;     /* Deep Red */
+  --primary-light: #DC2626;    /* Bright Red */
+  --secondary: #111111;        /* Black */
+
+  /* ==========================
+        STATUS COLORS
+  ========================== */
+
+  --success: #16A34A;
+  --warning: #F59E0B;
+  --danger: #DC2626;
+
+  /* ==========================
+        BACKGROUNDS
+  ========================== */
+
+  --background: #0F0F0F;       /* Main Website Background */
+  --surface: #1A1A1A;          /* Navbar/Footer Background */
+  --card: #FFFFFF;            /* Card Background */
+
+  /* ==========================
+        TEXT COLORS
+  ========================== */
+
+  --text-primary: #111827;
+  --text-secondary: #6B7280;
+  --text-light: #FFFFFF;
+
+  /* ==========================
+        BORDER
+  ========================== */
+
+  --border: #E5E7EB;
+
+  /* ==========================
+         SPACING
+  ========================== */
+
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+
+  /* ==========================
+         BORDER RADIUS
+  ========================== */
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  /* ==========================
+         SHADOWS
+  ========================== */
+
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.08);
+
+  --shadow-md: 0 6px 18px rgba(0, 0, 0, 0.12);
+
+  --shadow-lg: 0 12px 30px rgba(0, 0, 0, 0.18);
+
+  /* ==========================
+         TRANSITIONS
+  ========================== */
+
+  --transition: all 0.3s ease;
+}

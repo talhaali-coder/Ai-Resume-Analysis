@@ -1,0 +1,27 @@
+.cta {
+  padding: 100px 0;
+  background: var(--background);
+}
+
+.cta-box {
+  background: #8a909b;
+  border-radius: var(--radius-xl);
+  padding: 70px 40px;
+  text-align: center;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--border);
+}
+
+.cta-box h2 {
+  font-size: 42px;
+  margin-bottom: 20px;
+  color: #111827;
+}
+
+.cta-box p {
+  max-width: 700px;
+  margin: 0 auto 35px;
+  line-height: 1.8;
+  font-size: 18px;
+  color: #393c40;
+}

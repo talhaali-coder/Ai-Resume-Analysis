@@ -1,0 +1,12 @@
+.stat-icon {
+  color: #dc2626;
+  margin-bottom: 18px;
+  display: flex;
+  justify-content: center;
+  transition: 0.3s;
+}
+
+.stat-card:hover .stat-icon {
+  transform: scale(1.15) rotate(8deg);
+  color: #ef4444;
+}

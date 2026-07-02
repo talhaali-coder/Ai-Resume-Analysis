@@ -1,0 +1,105 @@
+.suggestions-card{
+
+    margin-top:40px;
+
+    background:#1b1b1b;
+
+    border:1px solid rgba(220,38,38,.25);
+
+    border-radius:18px;
+
+    padding:35px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.35);
+
+    transition:.35s;
+
+}
+
+.suggestions-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 20px 40px rgba(220,38,38,.2);
+
+}
+
+.suggestions-card h2{
+
+    color:white;
+
+    margin-bottom:30px;
+
+}
+
+.suggestions-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+}
+
+.suggestion-item{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:18px;
+
+    padding:18px;
+
+    border-radius:12px;
+
+    background:#252525;
+
+    transition:.3s;
+
+}
+
+.suggestion-item:hover{
+
+background:#303030;
+
+transform:translateX(10px);
+
+box-shadow:0 10px 25px rgba(220,38,38,.2);
+
+}
+
+.suggestion-icon{
+
+    width:36px;
+
+    height:36px;
+
+    border-radius:50%;
+
+    background:#991B1B;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-weight:bold;
+
+    flex-shrink:0;
+
+}
+
+.suggestion-item p{
+
+    color:#d1d5db;
+
+    line-height:1.7;
+
+    margin:0;
+
+}

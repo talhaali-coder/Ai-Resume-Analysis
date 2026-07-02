@@ -1,0 +1,505 @@
+.match-page{
+
+max-width:1200px;
+
+margin:auto;
+
+padding:60px 20px;
+
+}
+
+.match-page h1{
+
+text-align:center;
+
+font-size:42px;
+
+margin-bottom:40px;
+
+color:white;
+
+}
+
+.lists{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:30px;
+
+margin-top:50px;
+
+}
+
+@media(max-width:900px){
+
+.lists{
+
+grid-template-columns:1fr;
+
+}
+
+}
+.job-box{
+
+display:flex;
+
+flex-direction:column;
+
+gap:20px;
+
+}
+
+.job-box textarea{
+
+min-height:220px;
+
+padding:20px;
+
+border-radius:16px;
+
+background:#111827;
+
+color:white;
+
+border:1px solid #334155;
+
+resize:vertical;
+
+font-size:16px;
+
+outline:none;
+
+transition:.3s;
+
+}
+
+.job-box textarea:focus{
+
+border-color:#2563eb;
+
+box-shadow:0 0 20px rgba(37,99,235,.25);
+
+}
+
+.analyze-match-btn{
+
+padding:16px;
+
+background:#2563eb;
+
+color:white;
+
+border:none;
+
+border-radius:12px;
+
+font-size:18px;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.analyze-match-btn:hover{
+
+background:#1d4ed8;
+
+transform:translateY(-3px);
+
+}
+/* ===========================
+   Upload Area
+=========================== */
+
+.upload-box {
+  margin-bottom: 30px;
+}
+
+.upload-area {
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+
+  min-height: 260px;
+
+  border: 2px dashed #3b82f6;
+
+  border-radius: 22px;
+
+  background: rgba(17, 24, 39, 0.85);
+
+  transition: all .35s ease;
+
+  padding: 40px;
+
+}
+
+.upload-area:hover {
+
+  border-color: #60a5fa;
+
+  background: rgba(30,41,59,.95);
+
+  transform: translateY(-5px);
+
+}
+
+.upload-icon{
+
+  font-size:70px;
+
+  margin-bottom:20px;
+
+}
+
+.upload-area h3{
+
+  color:white;
+
+  font-size:28px;
+
+  margin-bottom:12px;
+
+}
+
+.upload-area p{
+
+  color:#cbd5e1;
+
+  font-size:18px;
+
+  margin-bottom:10px;
+
+}
+
+.upload-area span{
+
+  color:#60a5fa;
+
+  font-weight:600;
+
+}
+
+.selected-file{
+
+  margin-top:25px;
+
+  background:#16a34a;
+
+  color:white;
+
+  padding:12px 20px;
+
+  border-radius:999px;
+
+  font-weight:600;
+
+}
+/* ===========================
+   Drag Effect
+=========================== */
+
+.dragging{
+
+    border:2px dashed #60a5fa !important;
+
+    background:rgba(37,99,235,.20);
+
+    transform:scale(1.02);
+
+    box-shadow:
+
+        0 0 40px rgba(37,99,235,.45);
+
+    transition:.25s;
+
+}
+
+.dragging .upload-icon{
+
+    animation:bounce .8s infinite;
+
+}
+
+@keyframes bounce{
+
+0%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-10px);
+}
+
+100%{
+transform:translateY(0);
+}
+}
+/* ===========================
+   File Card
+=========================== */
+
+.file-card{
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+background:#0f172a;
+
+padding:20px;
+
+margin-top:30px;
+
+border-radius:18px;
+
+border:1px solid #334155;
+
+animation:fadeUp .4s;
+
+}
+
+.file-icon{
+
+font-size:48px;
+
+margin-right:20px;
+
+}
+
+.file-info{
+
+flex:1;
+
+}
+
+.file-info h4{
+
+color:white;
+
+margin-bottom:8px;
+
+font-size:18px;
+
+word-break:break-word;
+
+}
+
+.file-info p{
+
+color:#94a3b8;
+
+margin-bottom:8px;
+
+}
+
+.file-info span{
+
+color:#22c55e;
+
+font-weight:600;
+
+}
+
+.remove-file{
+
+background:#dc2626;
+
+color:white;
+
+border:none;
+
+width:45px;
+
+height:45px;
+
+border-radius:50%;
+
+cursor:pointer;
+
+font-size:20px;
+
+transition:.3s;
+
+}
+
+.remove-file:hover{
+
+background:#ef4444;
+
+transform:rotate(90deg);
+
+}
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(15px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+/* =============================
+   Score Circle
+============================= */
+
+.score-wrapper{
+
+margin-top:60px;
+
+display:flex;
+
+flex-direction:column;
+
+align-items:center;
+
+}
+
+.score-wrapper h2{
+
+color:white;
+
+margin-bottom:25px;
+
+font-size:34px;
+
+}
+
+.score-wrapper svg{
+
+filter:
+
+drop-shadow(0 0 30px rgba(59,130,246,.35));
+
+}
+
+.score-wrapper h3{
+
+margin-top:20px;
+
+font-size:28px;
+
+font-weight:700;
+
+}
+/* ==================================
+   Skills Card
+=================================== */
+
+.skills-card{
+
+background:#111827;
+
+border-radius:22px;
+
+padding:28px;
+
+border:1px solid #1f2937;
+
+box-shadow:0 15px 40px rgba(0,0,0,.35);
+
+}
+
+.skills-card h2{
+
+color:white;
+
+margin-bottom:25px;
+
+font-size:26px;
+
+}
+
+.badge-container{
+
+display:flex;
+
+flex-wrap:wrap;
+
+gap:14px;
+
+}
+
+.skill-badge{
+
+padding:12px 18px;
+
+border-radius:999px;
+
+font-weight:600;
+
+transition:.3s;
+
+cursor:default;
+
+font-size:15px;
+
+}
+
+.skill-badge:hover{
+
+transform:translateY(-4px) scale(1.05);
+
+}
+
+.badge-success{
+
+background:#16a34a;
+
+color:white;
+
+box-shadow:0 0 15px rgba(34,197,94,.3);
+
+}
+
+.badge-success:hover{
+
+box-shadow:0 0 25px rgba(34,197,94,.6);
+
+}
+
+.badge-danger{
+
+background:#dc2626;
+
+color:white;
+
+box-shadow:0 0 15px rgba(239,68,68,.3);
+
+}
+
+.badge-danger:hover{
+
+box-shadow:0 0 25px rgba(239,68,68,.6);
+
+}
+
+.empty-state{
+
+color:#94a3b8;
+
+font-style:italic;
+
+}

@@ -1,0 +1,29 @@
+.dashboard {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+.dashboard-title {
+  text-align: center;
+  font-size: 42px;
+  color: #ffffff;
+  margin-bottom: 40px;
+  font-weight: 700;
+}
+
+/* Top Cards */
+.dashboard-top {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+  margin-bottom: 35px;
+}
+
+/* Analysis Sections */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 25px;
+  margin-bottom: 35px;
+}

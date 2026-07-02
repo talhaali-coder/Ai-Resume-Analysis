@@ -1,0 +1,77 @@
+.upload-page {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 40px;
+  text-align: center;
+}
+
+.upload-page h1 {
+  color: #ffffff;
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.upload-page p {
+  color: #d1d5db;
+  font-size: 18px;
+  margin-bottom: 40px;
+}
+
+.drop-zone {
+  border: 3px dashed #991b1b;
+  background: #181818;
+  border-radius: 20px;
+  padding: 60px 30px;
+  cursor: pointer;
+  transition: all .3s ease;
+}
+
+.drop-zone:hover {
+  border-color: #ef4444;
+  background: #202020;
+}
+
+.drop-zone.dragging {
+  border-color: #ef4444;
+  background: rgba(220,38,38,.08);
+  transform: scale(1.02);
+}
+
+.upload-icon {
+  font-size: 70px;
+  margin-bottom: 20px;
+}
+
+.drop-zone h3 {
+  color: white;
+  margin-bottom: 10px;
+}
+
+.drop-zone span {
+  display: block;
+  color: #ef4444;
+  margin-bottom: 10px;
+}
+
+.drop-zone small {
+  color: #9ca3af;
+}
+
+.selected-file {
+  margin: 35px auto;
+  padding: 18px;
+  width: 420px;
+  max-width: 100%;
+  border-radius: 12px;
+  background: #1f1f1f;
+  border: 1px solid #333;
+}
+
+.selected-file strong {
+  color: #ffffff;
+}
+
+.selected-file p {
+  margin-top: 10px;
+  color: #ef4444;
+}
